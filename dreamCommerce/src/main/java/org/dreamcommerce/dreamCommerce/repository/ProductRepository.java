@@ -1,6 +1,6 @@
-package org.dreamcommerce.dreamCommerce.repository;
+package org.dreamcommerce.dreamcommerce.repository;
 
-import org.dreamcommerce.dreamCommerce.model.Product;
+import org.dreamcommerce.dreamcommerce.model.Product;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 public interface ProductRepository extends JpaRepository<Product, String> {

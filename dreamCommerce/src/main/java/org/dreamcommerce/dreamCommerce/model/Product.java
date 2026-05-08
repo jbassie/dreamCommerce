@@ -1,23 +1,23 @@
-package org.dreamcommerce.dreamCommerce.model;
+package org.dreamcommerce.dreamcommerce.model;
+
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
+import static jakarta.persistence.GenerationType.UUID;
 import jakarta.persistence.Id;
-import lombok.Data;
 import lombok.Getter;
 import lombok.Setter;
 
-
-//import java.util.UUID;
+import java.util.ArrayList;
+import java.util.List;
 
 @Entity
-//@Getter
-//@Setter
-@Getter
 @Setter
+@Getter
 public class Product {
     @Id
-    @GeneratedValue(strategy = GenerationType.UUID)
+    @GeneratedValue(strategy = UUID)
     private String id;
+    private String name;
+    private List<String> images = new ArrayList<>();
 }

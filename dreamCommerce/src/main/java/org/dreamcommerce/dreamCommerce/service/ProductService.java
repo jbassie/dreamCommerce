@@ -1,9 +1,12 @@
-package org.dreamcommerce.dreamCommerce.service;
+package org.dreamcommerce.dreamcommerce.service;
 
-import org.dreamcommerce.dreamCommerce.dtos.request.AddProductRequest;
-import org.dreamcommerce.dreamCommerce.dtos.response.AddProductResponse;
+import org.dreamcommerce.dreamcommerce.dto.request.AddProductRequest;
+import org.dreamcommerce.dreamcommerce.dto.request.UpdateProductRequest;
+import org.dreamcommerce.dreamcommerce.dto.response.AddProductResponse;
+import org.dreamcommerce.dreamcommerce.dto.response.UpdateProductResponse;
 
 public interface ProductService {
-
     AddProductResponse addProduct(AddProductRequest productRequest);
+
+    UpdateProductResponse updateProduct(String id, UpdateProductRequest updateProductRequest);
 }
